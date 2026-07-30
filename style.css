@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    transition: 0.3s;
+}
+
+header {
+    text-align: center;
+    background: #007bff;
+    color: white;
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background: #333;
+    padding: 10px;
+}
+
+nav ul li {
+    color: white;
+    margin: 0 15px;
+    cursor: pointer;
+}
+
+.tab {
+    display: none;
+    padding: 20px;
+}
+
+.active {
+    display: block;
+}
+
+img {
+    border-radius: 50%;
+}
+
+/* Dark mode */
+.dark {
+    background: #121212;
+    color: white;
+}

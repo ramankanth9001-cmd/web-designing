@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Your Name</h1>
+    <p>BCA Student | Web Developer</p>
+    <button onclick="toggleDarkMode()">🌙</button>
+</header>
+
+<nav>
+<ul>
+    <li onclick="openTab('about')">About</li>
+    <li onclick="openTab('education')">Education</li>
+    <li onclick="openTab('skills')">Skills</li>
+    <li onclick="openTab('contact')">Contact</li>
+</ul>
+</nav>
+
+<section id="about" class="tab active">
+    <h2>About Me</h2>
+    <img src="images/profile.jpg" width="150">
+    <p>I am a passionate web developer.</p>
+</section>
+
+<section id="education" class="tab">
+    <h2>Education</h2>
+    <p>BCA - Your College</p>
+</section>
+
+<section id="skills" class="tab">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+</section>
+
+<section id="contact" class="tab">
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+    <a href="resume/resume.pdf" download>Download Resume</a>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
